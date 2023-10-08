@@ -1,5 +1,5 @@
 *Todas as APIs estão disponibilizadas na sessão de [artefatos](#artefatos)*
-### Criando as categorias de produtos
+# Criando as categorias de produtos
 
 *Para que seja possível o cadastro de produtos e consequentemente o cliente conseguir escolher o produto deve ser cadastrado todas as categorias que a lanchonete irá trabalhar. Neste momento será Lanche, Acompanhamento, Bebida e Sobremesa.*
 
@@ -15,7 +15,7 @@
 
 ![img.png](./assets/images/img.png)
 
-### Criando os produtos que serão vendidos
+# Criando os produtos que serão vendidos
 
 1 - Localize a API Criar Produto
 
@@ -29,7 +29,7 @@
 
 ![img_3.png](img_3.png)
 
-### Cadastrando o Cliente
+# Cadastrando o Cliente
 
 1 - Localize a API Criar Cliente
 
@@ -41,7 +41,7 @@
 
 4 - Após a criação do pedido execute a API Identificar Cliente conforme a etapa 4
 
-### Identificando o Cliente
+# Identificando o Cliente
 
 1 - Localize a API Identificar Cliente
 
@@ -55,7 +55,7 @@
 
 ![img_8.png](img_8.png)
 
-### Realizando o pedido
+# Realizando o pedido
 
 1 - Localize a API Checkout Pedido
 
