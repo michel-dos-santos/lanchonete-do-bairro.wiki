@@ -1,6 +1,6 @@
 <p align="center">
     <a href="" rel="noopener">
-        <img width=400px height=300px src="./documentation/assets/images/banner.png" alt="The Cat API logo">
+        <img width=400px height=300px src="./assets/images/banner.png" alt="The Cat API logo">
     </a>
 </p>
 
