@@ -1,4 +1,4 @@
-*Todas as APIs estão disponibilizadas na sessão de [artefatos](#artefatos)*
+*Todas as APIs estão disponibilizadas na sessão de [artefatos](https://github.com/michel-dos-santos/lanchonete-do-bairro/wiki/Artefatos)*
 # Criando as categorias de produtos
 
 *Para que seja possível o cadastro de produtos e consequentemente o cliente conseguir escolher o produto deve ser cadastrado todas as categorias que a lanchonete irá trabalhar. Neste momento será Lanche, Acompanhamento, Bebida e Sobremesa.*
