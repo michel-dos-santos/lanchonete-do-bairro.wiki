@@ -17,6 +17,8 @@
 <p align="center"> Projeto criado com intuido de garantir que a lanchonete possa atender os clientes de maneira eficiente, gerenciando seus pedidos e estoques de forma adequada...
 </p>
 
+# Grupo 3SOAT ‐ G38
+
 <p align="center">RM352301 - Andre Felipe Godoi Moura</p>
 <p align="center">RM351036 - Bruna Toledo Pereira</p>
 <p align="center">RM351991 - Michel dos Santos Silva</p>
