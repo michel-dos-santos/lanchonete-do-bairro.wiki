@@ -7,7 +7,7 @@
 
 2 - Como requisito esta API necessita que sejá informada o nome e a descrição da categoria que deseja cadastrar
 
-![img_1.png](img_1.png)
+![img_1.png](assets/img_1.png)
 
 3 - Após preenchimento envie a requisição e se estiver tudo certo conforme as validações/regras de negócio a categoria será criada, caso contrario a API retornará o que aconteceu de errado.
 
