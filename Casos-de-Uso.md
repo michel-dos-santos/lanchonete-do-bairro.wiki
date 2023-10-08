@@ -7,13 +7,13 @@
 
 2 - Como requisito esta API necessita que sejá informada o nome e a descrição da categoria que deseja cadastrar
 
-![img_1.png](assets/images/img_1.png)
+![img_1.png](./assets/images/img_1.png)
 
 3 - Após preenchimento envie a requisição e se estiver tudo certo conforme as validações/regras de negócio a categoria será criada, caso contrario a API retornará o que aconteceu de errado.
 
 4 - Após a criação das categorias execute a API Listar Categorias, caso você criou as 4 categorias o resultado será algo parecido com:
 
-![img.png](img.png)
+![img.png](./assets/images/img.png)
 
 ### Criando os produtos que serão vendidos
 
@@ -21,7 +21,7 @@
 
 2 - Como requisito esta API necessita que sejá informada o nome, descrição, imagem, preço unitário e a categoria que o produto pertence
 
-![img_2.png](img_2.png)
+![img_2.png](./assets/images/img_2.png)
 
 3 - Após preenchimento envie a requisição e se estiver tudo certo conforme as validações/regras de negócio o produto será criada e vinculado a categoria informada, caso contrario a API retornará o que aconteceu de errado.
 
