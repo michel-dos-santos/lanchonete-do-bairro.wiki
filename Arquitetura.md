@@ -18,3 +18,19 @@
   - Conhecida como Arquitetura Hexagonal ou arquitetura de portas e adaptadores, tem como objetivo tornar todos os componentes do software fracamente acoplados, tornando de fácil substituição e facilitando na automação de teste. Com essa abordagem, podemos trocar facilmente as diferentes camadas do aplicativo. A ideia da Arquitetura Hexagonal é colocar entradas e saídas nas bordas de nosso design. A lógica de negócios não deve depender de expormos uma API REST e não deve depender de onde obtemos os dados.
 
 # DDD
+## Dicionário de linguagem Ubíqua
+
+|Termo|Significado|
+|---|---|
+|Cliente|A pessoa que faz o pedido na lanchonete|
+|Atendente|A pessoa que anota e direciona o pedido do cliente par a cozinha|
+|Produto|Item comercializado pela lanchonete, podendo ser classificado pelas categorias|
+|Categoria|Categoria de produto, que pode ser: lanche, acompanhamento, bebida ou sobremesa|
+|Pedido|Contém os produtos que o cliente deseja comprar|
+|Cozinha|Local em que os itens do pedido serão preparados|
+|Combo|Combinado que o cliente pode comprar composto por Lanche, Acompanhemento, Bebida e Sobremesa|
+|Lanche|Produto normalmente composto por pão, queijo, proteína, vegetais, molhos ou outros ingredientes|
+|Acompanhamento|Produto que geralmente acompanha o lanche e que pode ser consumido anteriormente ou junto com o mesmo, como batata frita, anéis de cebola, nuggets, etc|
+|Bebida|Produto para beber como suco, água, cerveja, refrigerante|
+|Sobremesa|Produto doce, geralmente consumido após o lanche, como tortas, brownies, sundae, etc|
+|Opcional|Itens que podem ser adicionados ou removidos nos produtos adicionados ao pedido, faz parte da personalização. Por exemplo: Bacon extra no lanche, batata com cheddar, bebida sem gelo, lanche sem molho. Podem ter custo ou não|
