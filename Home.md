@@ -18,7 +18,6 @@
 </p>
 
 # Grupo 3SOAT ‐ G38
-
-<p align="center">RM352301 - Andre Felipe Godoi Moura</p>
-<p align="center">RM351036 - Bruna Toledo Pereira</p>
-<p align="center">RM351991 - Michel dos Santos Silva</p>
+* RM352301 - Andre Felipe Godoi Moura
+* RM351036 - Bruna Toledo Pereira
+* RM351991 - Michel dos Santos Silva
