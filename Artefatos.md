@@ -1,0 +1,2 @@
+- [Swagger](assets%2Flanchonete-do-bairro.yaml)
+- [Collection Insomnia](assets%2FCollection_Insomnia.json)
