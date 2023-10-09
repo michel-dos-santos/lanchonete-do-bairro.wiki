@@ -48,3 +48,4 @@
 |Suporte|Acompanhamento do pedido; Gerenciamento dos clientes; Gerenciamento dos produtos; Gerenciamento das categorias|
 
 ## Context Map
+![context-map.drawio.svg](assets/ddd/context-map.drawio.svg)
