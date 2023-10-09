@@ -49,6 +49,6 @@
 
 ## Diagramas
 [![Alternative Text](assets/ddd/context-map.drawio.svg)](assets/ddd/context-map.drawio.svg)
-[![](bounded-context.drawio.svg)](assets/ddd/bounded-context.drawio.svg)
-[![](domain-storytelling.drawio.svg)](assets/ddd/domain-storytelling.drawio.svg)
-[![](event-storming.drawio.svg)](assets/ddd/event-storming.drawio.svg)
+[![Alternative Text](assets/ddd/bounded-context.drawio.svg)](assets/ddd/bounded-context.drawio.svg)
+[![Alternative Text](assets/ddd/domain-storytelling.drawio.svg)](assets/ddd/domain-storytelling.drawio.svg)
+[![Alternative Text](assets/ddd/event-storming.drawio.svg)](assets/ddd/event-storming.drawio.svg)
