@@ -46,3 +46,5 @@
 |Principal|Lanches artesanais com tempero especial|
 |Genérico|Sistema de Pagamento|
 |Suporte|Acompanhamento do pedido; Gerenciamento dos clientes; Gerenciamento dos produtos; Gerenciamento das categorias|
+
+## Context Map
