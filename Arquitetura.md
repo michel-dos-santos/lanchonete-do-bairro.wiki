@@ -47,5 +47,8 @@
 |Genérico|Sistema de Pagamento|
 |Suporte|Acompanhamento do pedido; Gerenciamento dos clientes; Gerenciamento dos produtos; Gerenciamento das categorias|
 
-## Context Map
+## Diagramas
 ![context-map.drawio.svg](assets/ddd/context-map.drawio.svg)
+![bounded-context.drawio.svg](assets/ddd/bounded-context.drawio.svg)
+![domain-storytelling.drawio.svg](assets/ddd/domain-storytelling.drawio.svg)
+![event-storming.drawio.svg](assets/ddd/event-storming.drawio.svg)
