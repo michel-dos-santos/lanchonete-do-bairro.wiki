@@ -34,3 +34,6 @@
 |Bebida|Produto para beber como suco, água, cerveja, refrigerante|
 |Sobremesa|Produto doce, geralmente consumido após o lanche, como tortas, brownies, sundae, etc|
 |Opcional|Itens que podem ser adicionados ou removidos nos produtos adicionados ao pedido, faz parte da personalização. Por exemplo: Bacon extra no lanche, batata com cheddar, bebida sem gelo, lanche sem molho. Podem ter custo ou não|
+|Status|Indica qual estágio da preparação o pedido se encontra, como, "Recebido", "Em preparação", "Pronto" e "Finalizado".|
+|Notifica|Envio de atualização da preparação a cada mudança de status, para o cliente.|
+|Fila de preparação|A ordem em que os pedidos são processados na cozinha, normalmente seguindo uma ordem de chegada.|
