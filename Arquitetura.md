@@ -37,3 +37,12 @@
 |Status|Indica qual estágio da preparação o pedido se encontra, como, "Recebido", "Em preparação", "Pronto" e "Finalizado".|
 |Notifica|Envio de atualização da preparação a cada mudança de status, para o cliente.|
 |Fila de preparação|A ordem em que os pedidos são processados na cozinha, normalmente seguindo uma ordem de chegada.|
+
+## Mapeamento de domínios
+* **Domínio** - Venda de lanches, bebidas, acompanhamentos e sobremesas
+
+|Subdomínio|Descrição|
+|---|---|
+|Principal|Lanches artesanais com tempero especial|
+|Genérico|Sistema de Pagamento|
+|Suporte|Acompanhamento do pedido; Gerenciamento dos clientes; Gerenciamento dos produtos; Gerenciamento das categorias|
