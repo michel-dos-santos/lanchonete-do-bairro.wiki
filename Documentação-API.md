@@ -14,18 +14,15 @@ _Existe duas forma de acessar a documentação das APIs e obter todos os detalhe
 # Rodando a aplicação
 
 ## Pré-requisito
-- Ter o maven e o docker instalado na maquina
+- Ter o maven (caso queira rodar pela IDE) e o docker instalado na maquina
 
 ## Executando a aplicação
-1 - A aplicação esta usando docker com isso para rodar a aplicação basta ir na pasta raiz executar o ```mvn clean install``` e rodar o comando ```sudo docker compose up -d``` o mesmo irá executar as seguintes etapas:
+1 - A aplicação esta usando docker com isso para rodar a aplicação basta ir na pasta raiz e executar o comando ```sudo docker compose up -d``` o mesmo irá executar as seguintes etapas:
 - Buildar a aplicação
 - Configurar a rede interna
 - Vincular as dependências entre os serviços de banco de dados e API
-- Baixar todas as imagens necessárias incluindo o Java 11, banco de dados Postgres, Prometheus e Grafana
-- Rodar o script inicial para a criação das tabelas
+- Baixar todas as imagens necessárias incluindo o Java 11, banco de dados Postgres
 - Iniciar a aplicação na porta 8081
-- Iniciar o prometheus na porta 9090
-- Iniciar o grafana na porta 3000
 
 2 - Rodar o comando ```sudo docker compose ps``` para verificar se o "State" está UP ou simplesmente chamar o health check que foi disponibilizado na [Collection Insomnia](assets%2FCollection_Insomnia.json)
 
@@ -41,13 +38,13 @@ _Existe duas forma de acessar a documentação das APIs e obter todos os detalhe
 # Monitorando a aplicação
 
 ## Analisando o log da aplicação via docker
-- 1 - asdfasdf asdfasdf asdfasdf asdfasdf
+- 1 - Será dicionado futuramente
 
 ## Acessando o prometheus
-- 1 - asdfasdf asdfasdf asdfasdf asdfasdf
+- 1 - Será dicionado futuramente
 
 ## Acessando o grafana
-- 1 - asdfasdf asdfasdf asdfasdf asdfasdf
+- 1 - Será dicionado futuramente
 
 # Cobertura de Teste Unitário
-- 1 - asdfasdf asdfasdf asdfasdf asdfasdf
+- 1 - Será dicionado futuramente
