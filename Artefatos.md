@@ -1,2 +1,3 @@
 - [Swagger](assets%2Flanchonete-do-bairro.yaml)
 - [Collection Insomnia](assets%2FCollection_Insomnia.json)
+- [Mock flow payment order](assets%2FMock_Flow_Payment.json)
