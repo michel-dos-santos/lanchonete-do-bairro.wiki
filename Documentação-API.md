@@ -1,3 +1,51 @@
+# Rodando a aplicação com Kubernetes
+
+## Pré-requisito
+- Ter o kubernetes e o docker instalado na maquina
+- Ter o minikube instalado na maquina
+
+## Iniciando o minikube
+- Rodar o comando ```minikube start``` e aguardar a sua inicialização
+
+## Criando Secret, PV, PVC, Deployment, POD, SVC
+- A partir da pasta raiz do projeto rodar o seguinte comando para a criação da infra e serviços necessários para rodar o projeto ```kubectl apply -f data/k8s```
+
+### Criando os serviços separadamente caso seja necessário
+A partir da pasta raiz do projeto rodar os seguintes comandos:
+- #### Secret 
+  ```kubectl apply -f data/k8s/1-secrets.yml```
+- #### Persistent Volumes
+  ```kubectl apply -f data/k8s/2-services-pv.yml```
+- #### Persistent Volumes Clain
+  ```kubectl apply -f data/k8s/3-services-pvc.yml```
+- #### Deployment - DB e N8N
+  ```kubectl apply -f data/k8s/4-services-deployment.yml```
+- #### Service - DB e N8N
+  ```kubectl apply -f data/k8s/5-services-svc.yml```
+- #### Deployment - Adapter Consumer Billing
+  ```kubectl apply -f data/k8s/6-adapter-consumer-billing-deployment.yml```
+- #### Service - Adapter Consumer Billing
+  ```kubectl apply -f data/k8s/7-adapter-consumer-billing-svc.yml```
+- #### Deployment - Adapter Rest API
+  ```kubectl apply -f data/k8s/8-adapter-rest-deployment.yml```
+- #### Service - Adapter Rest API
+  ```kubectl apply -f data/k8s/9-adapter-rest-svc.yml```
+
+## Verificando Secret, PV, PVC, Deployment, POD, SVC se foram criados e inicializados corretamente
+- Rodar o seguinte comando ```kubectl get secret,pv,pvc,deployment,pod,svc``` ou rodar simplesmente ```kubectl get all```
+
+## Criando o Mock flow payment order com o serviço N8N
+- 1 - Verificar o ip onde o kubernetes control plane esta rodando, rodar o comando ``` kubectl cluster-info```
+- 2 - Acessar o browser e digitar a seguinte URL ```http://192.168.49.2:31678``` e apertar o enter
+- 3 - Preencher com o seu Email, First name, Last name e o um password e clicar no botão Next
+  ![n8n_1.png](assets/images/n8n_1.png)
+- 4 - Selecionar conforme a seguinte imagem e clicar em Get started
+  ![n8n_2.png](assets/images/n8n_2.png)
+- 5 - No canto superior direito clicar nos 3 pontinhos (...) e em Import from URL..., usar a seguinte URL para fazer o import ```https://github.com/michel-dos-santos/lanchonete-do-bairro/wiki/assets%2FMock_Flow_Payment.json```
+- 6 - Após o importe, no canto superior direito clicar no toggle switch para Ativar o fluxo
+- 7 - Caso queira ver as execuções do fluxo poderá clicar no botão superior Executions e todos os detalhes recebidos, tanto em caso de sucesso e falha
+  ![n8n_3.png](assets/images/n8n_3.png)
+
 # Obtendo a documentação da api
 _Existe duas forma de acessar a documentação das APIs e obter todos os detalhes de schemas, methods, requestBody, responseBody e status:_
 - Via request: [http://server:port/context-path/documentation](http://server:port/context-path/documentation)
@@ -11,7 +59,7 @@ _Existe duas forma de acessar a documentação das APIs e obter todos os detalhe
   - ```context-path:``` The context path of the application (default /api)
   - ![img.png](assets/images/documentation-from-ui.png)
 
-# Rodando a aplicação
+# Rodando a aplicação com Docker
 
 ## Pré-requisito
 - Ter o maven (caso queira rodar pela IDE) e o docker instalado na maquina
