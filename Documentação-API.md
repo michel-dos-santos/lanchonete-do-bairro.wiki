@@ -92,18 +92,18 @@ _Existe duas forma de acessar a documentação das APIs e obter todos os detalhe
 # Monitorando a aplicação
 _Todas as APIs para consultar a saúde/métricas das aplicações/APIs estão disponíveis dentro da collection que pode ser encontrada na seção dos artefatos_
 
-![metrics_1.png](metrics_1.png)
+![metrics_1.png](assets/images/metrics_1.png)
 
 ## Health Check
-- Adapter Rest API: ![metrics_2.png](metrics_2.png) 
-- Adapter Consumer Billing: ![metrics_3.png](metrics_3.png)
+- Adapter Rest API: ![metrics_2.png](assets/images/metrics_2.png) 
+- Adapter Consumer Billing: ![metrics_3.png](assets/images/metrics_3.png)
 
 ## Métricas
 _As métricas são baseadas na duração média e quantidade de execução para cada endpoint executado._
 _Segue alguns exemplos_
-- Duração em segundos para o endpoint que Cria Clientes: ![metrics_4.png](metrics_4.png)
-- Quantidade de execuções para o endpoint que Cria Clientes: ![metrics_5.png](metrics_5.png)
-- Quantidade de execuções para o endpoint que Lista Categorias: ![metrics_6.png](metrics_6.png)
+- Duração em segundos para o endpoint que Cria Clientes: ![metrics_4.png](assets/images/metrics_4.png)
+- Quantidade de execuções para o endpoint que Cria Clientes: ![metrics_5.png](assets/images/metrics_5.png)
+- Quantidade de execuções para o endpoint que Lista Categorias: ![metrics_6.png](assets/images/metrics_6.png)
 
 ## Stress Test
 _Utilizado o K6 para rodar os testes._
