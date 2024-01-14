@@ -5,7 +5,10 @@
 - OpenAPI para documentação das APIs
 - OpenFeign para integração com APIs externas
 - Docker
+- Minikube
+- Kubernetes
 - Spring Actuator para extração e geração de métricas da aplicação e ambiente
+- k6 (stress test)
 - Prometheus para consolidar e indexar as métricas usado para monitoramento e alertar eventos
 - Grafana para montar os dashboards das métricas da aplicação
 
