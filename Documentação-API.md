@@ -13,26 +13,32 @@
 ### Criando os serviços separadamente caso seja necessário
 A partir da pasta raiz do projeto rodar os seguintes comandos:
 - #### Secret 
-  ```kubectl apply -f data/k8s/1-secrets.yml```
+  ```kubectl apply -f data/k8s/1.1-secrets.yml```
 - #### Persistent Volumes
-  ```kubectl apply -f data/k8s/2-services-pv.yml```
+  ```kubectl apply -f data/k8s/1.2-services-pv.yml```
 - #### Persistent Volumes Clain
-  ```kubectl apply -f data/k8s/3-services-pvc.yml```
+  ```kubectl apply -f data/k8s/1.3-services-pvc.yml```
+- #### Metrics
+  ```kubectl apply -f data/k8s/1.4-metrics.yml```
 - #### Deployment - DB e N8N
-  ```kubectl apply -f data/k8s/4-services-deployment.yml```
+  ```kubectl apply -f data/k8s/2.1-services-deployment.yml```
 - #### Service - DB e N8N
-  ```kubectl apply -f data/k8s/5-services-svc.yml```
+  ```kubectl apply -f data/k8s/2.2-services-svc.yml```
 - #### Deployment - Adapter Consumer Billing
-  ```kubectl apply -f data/k8s/6-adapter-consumer-billing-deployment.yml```
+  ```kubectl apply -f data/k8s/3.1-adapter-consumer-billing-deployment.yml```
+- #### Horizontal Pod Autoscaler (HPA) - Adapter Consumer Billing
+  ```kubectl apply -f data/k8s/3.2-adapter-consumer-billing-hpa.yml```
 - #### Service - Adapter Consumer Billing
-  ```kubectl apply -f data/k8s/7-adapter-consumer-billing-svc.yml```
+  ```kubectl apply -f data/k8s/3.3-adapter-consumer-billing-svc.yml```
 - #### Deployment - Adapter Rest API
-  ```kubectl apply -f data/k8s/8-adapter-rest-deployment.yml```
+  ```kubectl apply -f data/k8s/4.1-adapter-rest-deployment.yml```
+- #### Horizontal Pod Autoscaler (HPA) - Adapter Rest API
+  ```kubectl apply -f data/k8s/3.2-adapter-adapter-rest-hpa.yml```
 - #### Service - Adapter Rest API
-  ```kubectl apply -f data/k8s/9-adapter-rest-svc.yml```
+  ```kubectl apply -f data/k8s/4.3-adapter-rest-svc.yml```
 
 ## Verificando Secret, PV, PVC, Deployment, POD, SVC se foram criados e inicializados corretamente
-- Rodar o seguinte comando ```kubectl get secret,pv,pvc,deployment,pod,svc``` ou rodar simplesmente ```kubectl get all```
+- Rodar o seguinte comando ```kubectl get secret,pv,pvc,deployment,pod,svc,hpa``` ou rodar simplesmente ```kubectl get all```
 
 ## Criando o Mock flow payment order com o serviço N8N
 - 1 - Verificar o ip onde o kubernetes control plane esta rodando, rodar o comando ``` kubectl cluster-info```
@@ -99,6 +105,19 @@ _Segue alguns exemplos_
 - Quantidade de execuções para o endpoint que Cria Clientes: ![metrics_5.png](metrics_5.png)
 - Quantidade de execuções para o endpoint que Lista Categorias: ![metrics_6.png](metrics_6.png)
 
+## Stress Test
+_Utilizado o K6 para rodar os testes._
+
+_Parametros utilizados: 2000 VUs (Usuários) com uma duração de 60 segundos_
+
+_Cenários: Health check dos adapters, Lista de Categorias e Monitor de Pedidos_
+
+Para rodar o teste basta entrar na pasta ````/data/stress_test```` a partir do pasta raiz do projeto e rodar os seguintes comandos: ```npm run test```
+
+Após a execução do teste será gerado um html com o consolidado do teste para visualizar basta abrir o arquivo ```summary.html``` localizado na pasta ````/data/stress_test````
+
+![stress_test_summary.html_1.png](assets%2Fimages%2Fstress_test_summary.html_1.png)
+![stress_test_summary.html_2.png](assets%2Fimages%2Fstress_test_summary.html_2.png)
 
 ## Analisando o log da aplicação via docker
 - 1 - Será dicionado futuramente
