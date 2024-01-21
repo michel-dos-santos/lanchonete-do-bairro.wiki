@@ -1,3 +1,5 @@
 - [Swagger](assets%2Flanchonete-do-bairro.yaml)
 - [Collection Insomnia](assets%2FCollection_Insomnia.json)
 - [Mock flow payment order](assets%2FMock_Flow_Payment.json)
+- [1 - Estrutura do Projeto](assets/videos/Estrutura%20do%20Projeto.mp4)
+- [2 - Arquitetura do Projeto](assets/videos/Arquitetura%20do%20Projeto.mp4)
