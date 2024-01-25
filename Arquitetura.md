@@ -23,7 +23,7 @@
 ![arquitetura-hexagonal.drawio.svg](assets/arquitetura-hexagonal.drawio.svg)
 
 - Clean Architecture (Arquitetura usada atualmente)
-  - Tenta fornecer uma metodologia a ser usada na codificação, a fim de facilitar o desenvolvimento códigos, permitir uma melhor manutenção, atualização e menos dependências. Um objetivo importante da Clean Architecture é fornecer aos desenvolvedores uma maneira de organizar o código de forma que encapsule a lógica de negócios, mas mantenha-o separado do mecanismo de entrega
+  - Conhecida como Arquitetura Limpa, ela tenta fornecer uma metodologia a ser usada na codificação, a fim de facilitar o desenvolvimento códigos, permitir uma melhor manutenção, atualização e menos dependências. Um objetivo importante da Clean Architecture é fornecer aos desenvolvedores uma maneira de organizar o código de forma que encapsule a lógica de negócios, mas mantenha-o separado do mecanismo de entrega
   - Premissas deste padrão de arquitetura:
     - Independência de framework
     - Independência de Interface de usuário
