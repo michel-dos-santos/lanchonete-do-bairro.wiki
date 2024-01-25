@@ -17,10 +17,20 @@
 - OOP (Programação Orientada a Objetos)
 - DTO (Data Transfer Object)
 - Microserviço
-- Ports and Adapters Architecture
+- Ports and Adapters Architecture (Arquitetura usada no início do projeto)
   - Conhecida como Arquitetura Hexagonal ou arquitetura de portas e adaptadores, tem como objetivo tornar todos os componentes do software fracamente acoplados, tornando de fácil substituição e facilitando na automação de teste. Com essa abordagem, podemos trocar facilmente as diferentes camadas do aplicativo. A ideia da Arquitetura Hexagonal é colocar entradas e saídas nas bordas de nosso design. A lógica de negócios não deve depender de expormos uma API REST e não deve depender de onde obtemos os dados.
 
 ![arquitetura-hexagonal.drawio.svg](assets/arquitetura-hexagonal.drawio.svg)
+
+- Clean Architecture (Arquitetura usada atualmente)
+  - Tenta fornecer uma metodologia a ser usada na codificação, a fim de facilitar o desenvolvimento códigos, permitir uma melhor manutenção, atualização e menos dependências. Um objetivo importante da Clean Architecture é fornecer aos desenvolvedores uma maneira de organizar o código de forma que encapsule a lógica de negócios, mas mantenha-o separado do mecanismo de entrega
+  - Premissas deste padrão de arquitetura:
+    - Independência de framework
+    - Independência de Interface de usuário
+    - Independência de banco de dados
+    - Independência de agentes externos
+    - Testabilidade
+![clean-architecture.png](assets/images/clean-architecture.png)
 
 # DDD
 ## Dicionário de linguagem Ubíqua
