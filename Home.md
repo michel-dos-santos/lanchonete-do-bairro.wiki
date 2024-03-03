@@ -4,7 +4,7 @@
     </a>
 </p>
 
-<h3 align="center"><a href="https://lanchonetedobairro.com" rel="noopener">Lanchonete do Bairro</a></h3>
+<div align="center" style="font-size: 30px"><a href="https://lanchonetedobairro.com" rel="noopener">Lanchonete do Bairro</a></div>
 
 <div align="center">
 
