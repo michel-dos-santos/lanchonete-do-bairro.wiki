@@ -54,3 +54,5 @@ _A partir da raiz do projeto de infra seguir o passos abaixo:_
 ## Excluindo a stack com o CloudFormation
 _A partir da raiz do projeto de infra seguir o passos abaixo para que toda a infra da aplicação seja exluída:_
 - Rodar o comando ```/bin/bash src/cloudformation/manager-stack.sh``` e escolher a opção 2 - Excluir Stack. Aguarde até que o script reconheça que sua stack foi excluída com sucesso na AWS.
+
+_Observação: Em caso de erro ao deletar o VPC delete o loadbalance manualmente via console primeiro._
