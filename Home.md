@@ -9,8 +9,8 @@
 <div align="center">
 
 [![Status](https://img.shields.io/badge/status-active-success.svg)]()
-![Coverage](.github/badges/jacoco.svg)
-![Branches](.github/badges/branches.svg)
+[![Coverage](https://github.com/michel-dos-santos/lanchonete-do-bairro/blob/develop/.github/badges/jacoco.svg)]()
+[![Branches](https://github.com/michel-dos-santos/lanchonete-do-bairro/blob/develop/.github/badges/branches.svg)]()
 
 </div>
 
