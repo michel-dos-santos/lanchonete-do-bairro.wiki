@@ -10,9 +10,13 @@ _A partir da raiz do projeto de infra seguir o passos abaixo:_
   - Adicionar abaixo do data o seguinte conteúdo, apenas antes mude ```651545159288``` para o seu account number da AWS:
     ```
     mapUsers: |
-      - userarn: arn:aws:iam::651545159288:root
-        groups:
-        - system:masters
+        - userarn: arn:aws:iam::651545159288:root
+          groups:
+          - system:masters
+        - userarn: arn:aws:iam::651545159288:user/user-app-lanchonete-do-bairro
+          username: user-app-lanchonete-do-bairro
+          groups:
+          - system:masters
     ```
 - Verificando os recursos criados:
 ![img_2.png](assets/images/manager-stack-aws-3.png)
