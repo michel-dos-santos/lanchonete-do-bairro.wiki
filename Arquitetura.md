@@ -68,3 +68,4 @@
 [![Alternative Text](assets/ddd/domain-storytelling.drawio.svg)](assets/ddd/domain-storytelling.drawio.svg)
 [![Alternative Text](assets/ddd/event-storming.drawio.svg)](assets/ddd/event-storming.drawio.svg)
 [![Alternative Text](assets/arquitetura-kubernetes.drawio.svg)](assets/arquitetura-kubernetes.drawio.svg)
+[![Alternative Text](assets/diagram-database.drawio.svg)](assets/diagram-database.drawio.svg)
