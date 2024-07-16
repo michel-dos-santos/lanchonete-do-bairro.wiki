@@ -2,14 +2,33 @@
 _A partir da raiz do projeto de infra seguir o passos abaixo:_
 
 ## Pré-requisito
-- Ter o kubernetes e o docker instalado na maquina
+- Ter o kubernetes, docker e o terraform instalado na maquina
 
-## Criando a stack com o CloudFormation
-- Rodar o comando ```/bin/bash src/cloudformation/manager-stack.sh``` e escolher a opção 1 - Criar Stack. Aguarde até que o script reconheça que sua stack foi criada com sucesso na AWS.
-- Editar o config map do cluster para que seja exibido no console da AWS, rodar o seguinte comando ```kubectl edit configmap aws-auth -n kube-system```
-  - Adicionar abaixo do data o seguinte conteúdo, apenas antes mude ```651545159288``` para o seu account number da AWS:
-    ```
-    mapUsers: |
+## Criando a stack com o Terraform
+- Rodar o comando para criar a infra ```terraform apply``` a partir da pasta do terraform no projeto de infra
+
+## Setando o kube config
+- Rodar o comando abaixo para adicionar o novo contexto: ```aws eks --region us-east-1 update-kubeconfig --name lanchonete-do-bairro-eks-cluster```
+
+## Verificando os contextos que estão configurados na sua maquina
+```kubectl config get-contexts```
+
+## Criando o config map
+- Crie um yaml com o nome ```aws-auth-cm.yaml``` e com o seguinte conteúdo:
+  ```
+    apiVersion: v1
+    kind: ConfigMap
+    metadata:
+      name: aws-auth
+      namespace: kube-system
+    data:
+      mapRoles: |
+        - rolearn: arn:aws:iam::651545159288:role/eks-cluster-role-lanchonete-do-bairro
+          username: arn:aws:sts::651545159288:assumed-role/eks-cluster-role-lanchonete-do-bairro
+          groups:
+            - system:bootstrappers
+            - system:nodes
+      mapUsers: |
         - userarn: arn:aws:iam::651545159288:root
           groups:
           - system:masters
@@ -18,14 +37,10 @@ _A partir da raiz do projeto de infra seguir o passos abaixo:_
           groups:
           - system:masters
     ```
-- Verificando os recursos criados:
-![img_2.png](assets/images/manager-stack-aws-3.png)
-![img_3.png](assets/images/manager-stack-aws-4.png)
-![img_4.png](assets/images/manager-stack-aws-5.png)
-- A partir do UserPool e APP Client criado atualizar/criar as variaveis de ambiente no .env na raiz do projeto ```AWS_ACCESS_KEY, AWS_ACCESS_SECRET, AWS_REGION, AWS_COGNITO_CLIENT_ID e AWS_COGNITO_USER_POOL_ID```
+- Execute o seguinte comando para criar: ```kubectl apply -f aws-auth-cm.yaml```
 
 ## Configurando as credenciais sensíveis
-1 - Entrar na pasta src/k8s do projeto de infra e criar o arquivo de variáveis .env
+1 - Na raiz de cada projeto criar o arquivo de variáveis .env
 
 2 - Acrescentar as variáveis abaixo, porém com os seus dados de conexão
   ```
@@ -39,24 +54,24 @@ _A partir da raiz do projeto de infra seguir o passos abaixo:_
   DB_PASSWORD=postgres
   ```
 
-## Criando Secret, PV, PVC, Deployment, POD, SVC
-- A partir da pasta raiz do projeto de infra rodar o seguinte comando para a criação da infra e serviços necessários para rodar o projeto ```kubectl create secret generic dynamic-secrets --from-env-file=src/k8s/.env && kubectl apply -f src/k8s```
+## Criando Secret, Deployment, HPA, SVC
+- A partir da pasta raiz do projeto rodar o seguinte comando para a criação da infra e serviços necessários para rodar o projeto
+  - Catalogo: ```kubectl delete secret dynamic-secrets-catalogo --ignore-not-found && kubectl create secret generic dynamic-secrets-catalogo --from-env-file=.env && kubectl apply -f data/k8s```
+  - Clientes: ```kubectl delete secret dynamic-secrets-clientes --ignore-not-found && kubectl create secret generic dynamic-secrets-clientes --from-env-file=.env && kubectl apply -f data/k8s```
+  - Pedidos: ```kubectl delete secret dynamic-secrets-pedidos --ignore-not-found && kubectl create secret generic dynamic-secrets-pedidos --from-env-file=.env && kubectl apply -f data/k8s```
+  - Pagamentos: ```kubectl delete secret dynamic-secrets-pagamentos --ignore-not-found && kubectl create secret generic dynamic-secrets-pagamentos --from-env-file=.env && kubectl apply -f data/k8s```
 
 ## Verificando Secret, PV, PVC, Deployment, POD, SVC se foram criados e inicializados corretamente
 - Rodar o seguinte comando ```kubectl get secret,pv,pvc,deployment,pod,svc,hpa``` ou rodar simplesmente ```kubectl get all```
 
-## Verificando os contextos que estão configurados na sua maquina
-  ```kubectl config get-contexts```
+## Recursos criados
+![img_2.png](assets/images/manager-stack-aws-3.png)
+![img_3.png](assets/images/manager-stack-aws-4.png)
+![img_4.png](assets/images/manager-stack-aws-5.png)
 
-## Se precisar mudar o contexto use o seguinte comando
-```kubectl config use-context <NAME>```
-```
-  Exemplo:
-  kubectl config use-context minikube
-```
-
-## Excluindo a stack com o CloudFormation
-_A partir da raiz do projeto de infra seguir o passos abaixo para que toda a infra da aplicação seja exluída:_
-- Rodar o comando ```/bin/bash src/cloudformation/manager-stack.sh``` e escolher a opção 2 - Excluir Stack. Aguarde até que o script reconheça que sua stack foi excluída com sucesso na AWS.
-
-_Observação: Em caso de erro ao deletar o VPC delete o loadbalance manualmente via console primeiro._
+## Deletando Secret, Deployment, HPA, SVC
+- A partir da pasta raiz do projeto rodar o seguinte comando para a exclusão dos serviços
+  - Catalogo: ```kubectl delete secret dynamic-secrets-catalogo --ignore-not-found && kubectl delete -f data/k8s```
+  - Clientes: ```kubectl delete secret dynamic-secrets-clientes --ignore-not-found && kubectl delete -f data/k8s```
+  - Pedidos: ```kubectl delete secret dynamic-secrets-pedidos --ignore-not-found && kubectl delete -f data/k8s```
+  - Pagamentos: ```kubectl delete secret dynamic-secrets-pagamentos --ignore-not-found && kubectl delete -f data/k8s```
