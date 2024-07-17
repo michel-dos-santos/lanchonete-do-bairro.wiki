@@ -1,7 +1,10 @@
 ## Geral
 - [Swagger](assets%2Flanchonete-do-bairro.yaml)
 - [Collection Insomnia](assets%2FCollection_Insomnia.json)
-- [Mock flow payment order](assets%2FMock_Flow_Payment.json)
+- [ZAP Scanning Report - Catalogo](assets%2FZAP%20Scanning%20Report%20-%20Catalogo.pdf)
+- [ZAP Scanning Report - Clientes](assets%2FZAP%20Scanning%20Report%20-%20Clientes.pdf)
+- [ZAP Scanning Report - Pagamentos](assets%2FZAP%20Scanning%20Report%20-%20Pagamentos.pdf)
+- [ZAP Scanning Report - Pedidos](assets%2FZAP%20Scanning%20Report%20-%20Pedidos.pdf)
 
 ## Fase 2
 - 1 - Estrutura do Projeto disponível no [youtube](https://youtu.be/nIs0orhvlac) ou em [MP4](assets/videos/1%20-%20Estrutura%20do%20Projeto.mp4)
@@ -10,3 +13,9 @@
 
 ## Fase 3
 - 4 - Incrementando o Projeto disponível no [youtube](https://youtu.be/1yFWosCnNi8) ou em [MP4](assets/videos/4%20-%20Incrementando%20o%20Projeto.mp4)
+
+## Fase 4
+- 5 - Refatoração do Monolito disponível no [youtube](https://youtu.be/bEOzJ9E5Ei4) ou em [MP4](assets%2Fvideos%2F5%20-%20Refatora%C3%A7%C3%A3o%20do%20Monolito.mp4)
+
+## Fase 5
+- em preparação...
