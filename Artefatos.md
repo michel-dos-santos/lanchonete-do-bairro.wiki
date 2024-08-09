@@ -19,4 +19,4 @@
 - 5 - Refatoração do Monolito disponível no [youtube](https://youtu.be/bEOzJ9E5Ei4) ou em [MP4](assets%2Fvideos%2F5%20-%20Refatora%C3%A7%C3%A3o%20do%20Monolito.mp4)
 
 ## Fase 5
-- em preparação...
+- 6 - Trabalhando com privacidade de dados e LGPD, desenvolvimento seguro e utilizando o padrão SAGA Coreografado no [youtube](https://youtu.be/bEOzJ9E5Ei4) ou em [MP4](assets%2Fvideos%2F5%20-%20Refatora%C3%A7%C3%A3o%20do%20Monolito.mp4)
