@@ -5,6 +5,7 @@
 - [ZAP Scanning Report - Clientes](assets%2FZAP%20Scanning%20Report%20-%20Clientes.pdf)
 - [ZAP Scanning Report - Pagamentos](assets%2FZAP%20Scanning%20Report%20-%20Pagamentos.pdf)
 - [ZAP Scanning Report - Pedidos](assets%2FZAP%20Scanning%20Report%20-%20Pedidos.pdf)
+- [RIPD - Lanchonete do Bairro](assets%2FRIPD%20-%20Lanchonete%20do%20Bairro.pdf)
 
 ## Fase 2
 - 1 - Estrutura do Projeto disponível no [youtube](https://youtu.be/nIs0orhvlac) ou em [MP4](assets/videos/1%20-%20Estrutura%20do%20Projeto.mp4)
